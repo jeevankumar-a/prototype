@@ -1,0 +1,7 @@
+flowchart TD
+    Sensors[Smart Factory Sensors] -->|MQTT| IoT[AWS IoT Core]
+    IoT --> Flink[Apache Flink Stream Processor]
+    Flink --> Influx[InfluxDB]
+    Flink --> SNS[AWS SNS Topic]
+    Influx --> Grafana[Grafana Dashboard]
+    SNS --> Slack[Engineer Slack Notifications]
