@@ -1,0 +1,6 @@
+flowchart TD
+    Clients[Smart TVs and Mobile Apps] --> Akamai[Akamai CDN and DDoS Shield]
+    Akamai --> LB[Load Balancer]
+    LB --> Identity[Identity Service]
+    LB --> Catalog[Content Catalog Service]
+    LB --> Streaming[Streaming Engine]
