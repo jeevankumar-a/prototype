@@ -1,0 +1,6 @@
+flowchart TD
+    Client["Web and Mobile Clients"] --> CDN["CloudFront CDN & WAF"]
+    CDN --> APIGateway["API Gateway"]
+    APIGateway --> Auth["Auth Service"]
+    APIGateway --> Order["Order Service"]
+    APIGateway --> Payment["Payment Service"]
