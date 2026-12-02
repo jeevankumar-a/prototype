@@ -1,0 +1,6 @@
+flowchart TD
+    A[Smart thermostats and security cameras] -->|MQTT messages| B[IoT Core broker and firewall layer]
+    B --> C[Ingestion Gateway]
+    C -->|Authenticates device certificates| D[Device Registry]
+    C -->|Forwards telemetry data| E[Analytics Service]
+    C -->|Forwards telemetry data| F[Alert Engine]
