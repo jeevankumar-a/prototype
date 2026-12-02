@@ -1,0 +1,8 @@
+flowchart TD
+    A[Next.js Chat UI] -->|User Prompt| B[FastAPI Orchestrator]
+    B -->|Query Context| C[Pinecone Vector Database]
+    C -->|Return Context| B
+    B -->|Enriched Prompt| D[OpenAI LLM]
+    D -->|Stream Answer| B
+    B -->|Stream Answer| A
+    B -->|Log Interaction| E[MongoDB]
