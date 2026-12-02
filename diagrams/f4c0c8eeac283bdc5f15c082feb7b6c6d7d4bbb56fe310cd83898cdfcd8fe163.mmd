@@ -1,0 +1,9 @@
+flowchart TD
+    User["Users"] -->|"HTTPS"| React["React Web App"]
+    React -->|"HTTPS requests"| APIGW["AWS API Gateway"]
+    APIGW -->|"Routes requests"| Node["Node.js Backend Service"]
+    Node -->|"Caches data"| Redis["Redis"]
+    Node -->|"Stores user records"| PG["PostgreSQL"]
+    Node -->|"Publishes event"| Kafka["Kafka"]
+    Kafka -->|"Triggers"| Worker["Email Worker"]
+    Worker -->|"Sends receipt"| SendGrid["SendGrid"]
