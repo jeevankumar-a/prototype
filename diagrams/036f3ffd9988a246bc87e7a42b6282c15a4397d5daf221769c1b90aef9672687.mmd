@@ -1,0 +1,6 @@
+flowchart TD
+    Apps["Driver and Rider Apps"] --> WAF["Global Accelerator & WAF Layer"]
+    WAF --> EP["Edge Proxy"]
+    EP --> UPS["User Profile Service"]
+    EP --> GS["Geospatial Service"]
+    EP --> RME["Ride Matching Engine"]
