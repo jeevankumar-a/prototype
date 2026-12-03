@@ -1,0 +1,7 @@
+flowchart TD
+    Browser["Desktop Browsers"] --> Cloudflare["Cloudflare Proxy & Zero Trust"]
+    App["Patient Apps"] --> Cloudflare
+    Cloudflare --> Ingress["Ingress Controller"]
+    Ingress --> AMS["Access Management Service"]
+    Ingress --> EHR["Electronic Health Record Service"]
+    Ingress --> AS["Appointment Scheduler"]
